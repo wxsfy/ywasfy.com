@@ -77,6 +77,10 @@ footer{font-size:13px;color:var(--muted);display:flex;justify-content:space-betw
 @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (max-width:520px){main{padding:64px 20px 56px;gap:48px}.detail-inner{padding-left:16px}.avatar{width:56px;height:56px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.scroll-hint{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);pointer-events:none;opacity:0;transition:opacity .5s ease;z-index:10}
+.scroll-hint.show{opacity:1}
+.scroll-hint svg{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
 </style>
 </head>
 <body>
@@ -183,9 +187,21 @@ footer{font-size:13px;color:var(--muted);display:flex;justify-content:space-betw
 <footer><span>© 2026 YW</span><span>ywasfy.com</span></footer>
 </main>
 
+<div class="scroll-hint" id="scrollHint" aria-hidden="true">
+<span>Scroll</span>
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+</div>
+
 <script>
 (function(){
   var root=document.documentElement;
+  var hint=document.getElementById('scrollHint');
+  if(document.body.scrollHeight>window.innerHeight+80&&window.scrollY<40){
+    setTimeout(function(){if(window.scrollY<40)hint.classList.add('show')},1200);
+    window.addEventListener('scroll',function onS(){
+      if(window.scrollY>40){hint.classList.remove('show');window.removeEventListener('scroll',onS)}
+    },{passive:true});
+  }
   document.getElementById('theme').addEventListener('click',function(){
     var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
     root.setAttribute('data-theme',next);
