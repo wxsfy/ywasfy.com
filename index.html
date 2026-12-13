@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusuf Wasfy</title>
+<meta name="description" content="Digital Solutions Engineer at Snoonu. I build software, solve business problems, and know how to sell the solutions I create.">
+<meta property="og:title" content="Yusuf Wasfy">
+<meta property="og:description" content="Digital Solutions Engineer at Snoonu. I build software, solve business problems, and know how to sell the solutions I create.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ywasfy.com">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/headshot.webp">
+<meta name="theme-color" content="#0F0F0E">
+<script>try{var t=localStorage.getItem('yw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#111110;--muted:#696864;--line:#ECEBE8;--tile:#F2F1EE;--accent:#E8572A}
+[data-theme="dark"]{--bg:#0F0F0E;--ink:#EDEDEC;--muted:#93918C;--line:#242422;--tile:#1C1C1A;--accent:#FF7A45}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+a{color:inherit;text-decoration:none}
+p,h1,h2{text-wrap:pretty}
+.u{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;transition:opacity .2s ease}
+.u:hover{opacity:.7}
+main{max-width:680px;margin:0 auto;padding:96px 24px 80px;display:flex;flex-direction:column;gap:56px}
+section{display:flex;flex-direction:column;gap:24px}
+h2{margin:0;font-size:14px;font-weight:400;color:var(--muted)}
+.rule{height:1px;background:var(--line)}
+.muted{color:var(--muted)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px}
+h1{margin:0;font-size:32px;font-weight:500;letter-spacing:-.02em}
+.head-right{display:flex;align-items:center;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:22px;border:none;background:transparent;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:color .2s ease,background .2s ease}
+.icon-btn:hover{color:var(--ink);background:var(--tile)}
+.avatar{width:64px;height:64px;border-radius:32px;object-fit:cover;flex:none}
+.intro{margin:0;font-size:17px;line-height:1.65}
+.typed{display:flex;align-items:center;gap:8px;font-family:'Geist Mono',ui-monospace,monospace;font-size:13px;color:var(--muted);min-height:20px}
+.typed b{font-weight:400;color:var(--ink)}
+.caret{width:7px;height:15px;background:var(--accent);animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted);padding-top:4px}
+.links a:hover{color:var(--ink)}
+.roles{display:flex;flex-direction:column;gap:8px}
+.role{border-radius:12px;transition:background .2s ease}
+.role.open{background:var(--tile)}
+.row{display:flex;gap:14px;align-items:center;width:100%;padding:10px;margin:0;border:none;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:12px}
+.row:hover{background:rgba(128,128,128,.08)}
+.role.open .row:hover{background:transparent}
+.logo{width:32px;height:32px;border-radius:8px;object-fit:cover;flex:none}
+.who{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.who strong{font-size:15px;font-weight:500}
+.who span,.yr{font-size:14px;color:var(--muted)}
+.chev{flex:none;color:var(--muted);transition:transform .25s ease}
+.role.open .chev{transform:rotate(180deg)}
+.detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.role.open .detail{grid-template-rows:1fr}
+.detail>div{overflow:hidden}
+.detail-inner{padding:2px 16px 16px 56px;display:flex;flex-direction:column;gap:10px}
+.detail-inner .dates{font-size:13px;color:var(--muted)}
+.detail-inner ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.6}
+.detail-inner .tags{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;color:var(--muted)}
+.edu{display:flex;gap:14px;align-items:center;padding:0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:40px 24px}
+.proj{display:flex;flex-direction:column;gap:12px}
+.proj img{width:100%;height:auto;aspect-ratio:4/3;border-radius:12px;object-fit:cover;display:block;border:1px solid var(--line);transition:transform .4s ease}
+a.proj:hover img{transform:scale(1.015)}
+.proj .title{font-size:15px;font-weight:500}
+.proj p{margin:0;font-size:14px;line-height:1.6;color:var(--muted)}
+.contact p{margin:0;font-size:17px;line-height:1.65}
+footer{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rise{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (max-width:520px){main{padding:64px 20px 56px;gap:48px}.detail-inner{padding-left:16px}.avatar{width:56px;height:56px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="rise" style="gap:20px">
+<div class="head">
+<h1>Hey, I'm Yusuf Wasfy</h1>
+<div class="head-right">
+<button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark mode">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+</button>
+<img class="avatar" src="/assets/headshot.webp" alt="Yusuf Wasfy" width="64" height="64">
+</div>
+</div>
+<p class="intro">I'm a Digital Solutions Engineer at <span class="u">Snoonu</span>. I build software, solve business problems, and know how to sell the solutions I create.</p>
+<div class="typed" aria-hidden="true"><span>&gt;</span><b id="typed">Digital Solutions Engineer</b><span class="caret"></span></div>
+<span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Digital Solutions Engineer, Client Closer, Full-Stack Developer</span>
+<nav class="links" aria-label="Contact links">
+<a class="u" href="mailto:ywasfy1@gmail.com">Email</a>
+<a class="u" href="https://linkedin.com/in/ywasfy" target="_blank" rel="noopener">LinkedIn</a>
+</nav>
+</section>
+
+<div class="rule"></div>
+
+<section class="rise" style="animation-delay:.1s">
+<h2>Experience</h2>
+<div class="roles">
+
+<div class="role">
+<button class="row" type="button" aria-expanded="false" aria-controls="d-snoonu"><img class="logo" src="/assets/snoonu.webp" alt="" width="32" height="32"><span class="who"><strong>Snoonu</strong><span>Digital Solutions Engineer · full-stack, automation &amp; integrations</span></span><span class="yr">Present</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="detail" id="d-snoonu"><div><div class="detail-inner"><span class="dates">May 2026 - Present · Doha, Qatar</span><ul>
+<li>Design and deliver end-to-end automation solutions integrating enterprise SaaS, identity and cloud platforms, eliminating manual work for teams across the company.</li>
+<li>Partner with business stakeholders to scope requirements, present solution designs, and turn operational problems into working tools.</li>
+<li>Develop backend services, REST APIs and webhook integrations in Python, deployed on GCP and AWS with Docker and CI/CD pipelines.</li>
+<li>Ship features and bug fixes for internal web platforms used across the business.</li>
+<li>Own testing, QA and production monitoring for delivered solutions, keeping business-critical systems reliable.</li>
+</ul><span class="tags">Python · REST APIs · Webhooks · GCP · AWS · Docker · CI/CD</span></div></div></div>
+</div>
+
+<div class="role">
+<button class="row" type="button" aria-expanded="false" aria-controls="d-krowz"><img class="logo" src="/assets/krowz.webp" alt="" width="32" height="32"><span class="who"><strong>Krowz</strong><span>Co-Founder &amp; Developer</span></span><span class="yr">Present</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="detail" id="d-krowz"><div><div class="detail-inner"><span class="dates">2025 - Present · Windsor, ON</span><ul>
+<li>Co-founded a local deals platform connecting customers with restaurants, cafés and dessert spots, now live on the App Store.</li>
+<li>Sourced and signed every partner restaurant myself, pitching the value in person and closing them on contract.</li>
+<li>Built the full product end to end: the iOS app, backend, merchant admin portal and website.</li>
+<li>Designed a QR redemption flow with web-based staff verification, so merchants join with no app, hardware or training.</li>
+</ul><span class="tags">React Native · Expo · Supabase · Vercel</span></div></div></div>
+</div>
+
+<div class="role">
+<button class="row" type="button" aria-expanded="false" aria-controls="d-neo"><img class="logo" src="/assets/neo.webp" alt="" width="32" height="32"><span class="who"><strong>Neo Financial</strong><span>Financial Sales Consultant</span></span><span class="yr">2025</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="detail" id="d-neo"><div><div class="detail-inner"><span class="dates">May 2025 - Aug 2025 · Windsor, ON</span><ul>
+<li>Advised clients one-on-one, matching financial products to each client's needs.</li>
+<li>Explained fintech products in plain terms and onboarded clients to Neo's digital platform.</li>
+<li>Collaborated on outreach strategies to bring in new clients.</li>
+</ul><span class="tags">Consultative sales · Client onboarding</span></div></div></div>
+</div>
+
+<div class="role">
+<button class="row" type="button" aria-expanded="false" aria-controls="d-automind"><img class="logo" src="/assets/automind.webp" alt="" width="32" height="32"><span class="who"><strong>AutoMind</strong><span>Founder · client acquisition &amp; AI automation</span></span><span class="yr">2025</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="detail" id="d-automind"><div><div class="detail-inner"><span class="dates">2025</span><ul>
+<li>Won local businesses as clients in person and over the phone: dentists, barbers, plumbers and more.</li>
+<li>Ran discovery to find where they were losing money, then scoped, pitched and closed the fix.</li>
+<li>Built a 24/7 AI phone receptionist with Vapi that turned a dental clinic's missed after-hours calls into new patients.</li>
+</ul><span class="tags">Sales · Discovery · Vapi · LLMs · Automation</span></div></div></div>
+</div>
+
+<div class="role">
+<button class="row" type="button" aria-expanded="false" aria-controls="d-henkel"><img class="logo" src="/assets/henkel.webp" alt="" width="32" height="32"><span class="who"><strong>Henkel</strong><span>Software Developer Intern</span></span><span class="yr">2023</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="detail" id="d-henkel"><div><div class="detail-inner"><span class="dates">May 2023 - Aug 2023 · Cairo, Egypt</span><ul>
+<li>Investigated and resolved software defects across multiple application layers.</li>
+<li>Worked with the dev team to diagnose and fix production issues.</li>
+<li>Kept a strong focus on code quality and clear documentation.</li>
+</ul><span class="tags">Debugging · QA · Documentation</span></div></div></div>
+</div>
+
+</div>
+</section>
+
+<section class="rise" style="animation-delay:.15s">
+<h2>Education</h2>
+<div class="edu"><img class="logo" src="/assets/uwindsor.webp" alt="" width="32" height="32"><span class="who"><strong>University of Windsor</strong><span>Bachelor of Science in Computer Science</span></span><span class="yr">2025</span></div>
+</section>
+
+<section class="rise" style="animation-delay:.2s">
+<h2>Favorite projects</h2>
+<div class="grid">
+<div class="proj"><img src="/assets/luffy_cover.webp" alt="Luffy access request screen and project folder structure" loading="lazy" width="640" height="480"><span class="title">Luffy - Platform Management System</span><p>An AI assistant employees chat with in Slack to ask questions or request software access. Luffy routes approvals and grants access automatically, with a full audit trail.</p></div>
+<a class="proj" href="https://apps.apple.com/app/id6784631221" target="_blank" rel="noopener"><img src="/assets/krowz_cover.webp" alt="Krowz app: deals list, restaurant page and QR redemption screen" loading="lazy" width="640" height="480"><span class="title u">Krowz - Out on App Store ↗</span><p>Restaurant deals redeemed by QR code. I signed the partner restaurants myself and built the app end to end.</p></a>
+<a class="proj" href="https://www.automind.vip" target="_blank" rel="noopener"><img src="/assets/automind_cover.webp" alt="AutoMind - so you don't mind." loading="lazy" width="640" height="480"><span class="title u">AutoMind - AI Automation for Local Businesses ↗</span><p>A 24/7 AI phone receptionist that turned a dental clinic's missed after-hours calls into new patients.</p></a>
+<div class="proj"><img src="/assets/xau_cover.webp" alt="XAU Copilot signal over a TradingView XAU/USD chart" loading="lazy" width="640" height="480"><span class="title">XAU Copilot - Currently Profitable</span><p>An LLM reads live gold market data. Every signal is validated, risk-checked and sized before a trade is placed.</p></div>
+</div>
+</section>
+
+<div class="rule"></div>
+
+<section class="rise contact" id="contact" style="animation-delay:.25s;gap:16px">
+<h2>Contact</h2>
+<p>Best way to reach me is <a class="u" href="mailto:ywasfy1@gmail.com">ywasfy1@gmail.com</a> or <a class="u" href="https://linkedin.com/in/ywasfy" target="_blank" rel="noopener">LinkedIn</a>.</p>
+</section>
+
+<footer><span>© 2026 YW</span><span>ywasfy.com</span></footer>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('theme').addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('yw-theme',next)}catch(e){}
+  });
+  var roles=[].slice.call(document.querySelectorAll('.role'));
+  roles.forEach(function(r){
+    var b=r.querySelector('.row');
+    b.addEventListener('click',function(){
+      var open=!r.classList.contains('open');
+      roles.forEach(function(o){o.classList.remove('open');o.querySelector('.row').setAttribute('aria-expanded','false')});
+      if(open){r.classList.add('open');b.setAttribute('aria-expanded','true')}
+    });
+  });
+  var el=document.getElementById('typed');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var words=['Digital Solutions Engineer','Client Closer','Full-Stack Developer'],wi=0,ci=words[0].length,del=true;
+  function step(){
+    var w=words[wi],wait=95;
+    if(!del&&ci<w.length){ci++}
+    else if(!del){del=true;wait=2400}
+    else if(ci>0){ci--;wait=45}
+    else{del=false;wi=(wi+1)%words.length;wait=500}
+    el.textContent=w.slice(0,ci);
+    setTimeout(step,wait);
+  }
+  setTimeout(step,2400);
+})();
+</script>
+</body>
+</html>
